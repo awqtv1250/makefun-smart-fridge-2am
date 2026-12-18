@@ -1,5 +1,5 @@
 import { mkdirSync, writeFileSync } from 'fs';
-// What the smart fridge drops in the family group chat:
+// Revised: what the smart fridge drops in the family group chat at 2 A.M.:
 const parts = [
   'Fourth visit, same leftovers: either eat the chicken ',
   "or admit you're just here for the light and the judgment.",
